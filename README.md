@@ -1,6 +1,6 @@
 # AI Data Analyst Agent
 
-An AI-powered data analyst agent built with Python, featuring functional tool calling, LangGraph orchestration, Groq, DuckDB, and Streamlit.
+An AI-powered data analyst agent built with Python, featuring functional tool calling, LangGraph , GroqCloud, DuckDB, and Streamlit.
 
 ## Live Demo
 
