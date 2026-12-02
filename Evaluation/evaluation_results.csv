@@ -1,0 +1,4 @@
+question,expected,response,passed
+How many rows are in the dataset?,6,The dataset contains **6 rows**.,True
+Which department has the highest average salary?,Finance,"The **Finance** department has the highest average salary, with an average of **$77,500**.",True
+What is the average salary in the dataset?,60833.33,"The average salary in the dataset is **$60,833.33**.",True
