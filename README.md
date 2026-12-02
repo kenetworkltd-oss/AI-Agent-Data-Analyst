@@ -4,7 +4,7 @@ An AI-powered data analyst agent built with Python, featuring functional tool ca
 
 ## Live Demo
 
-[Try the AI Data Analyst Agent](https: )
+[Try the AI Data Analyst Agent](https://aiagentdataanalyst.streamlit.app/)
 
 ## Overview
 
